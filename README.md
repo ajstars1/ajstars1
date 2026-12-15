@@ -5,4 +5,6 @@
 
 🌱 JavaScript and Python aficionado, weaving seamless web journeys with Next.js.
 
+🔗 Portfolio: [ajstars.in](https://ajstars.in)
+
 ☕️ Open to collaborations!
